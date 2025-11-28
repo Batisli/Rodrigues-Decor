@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/*INTERATIVO*/
+
+.interativo {
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+
+/* INTERATIVO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #f4b8b8, #fad0c4);
+    color: #5f4436;
+}
+
+.interativo:hover {
+    color: hwb(132 5% 44% / 0.699); /* muda a cor quando o mouse passa */
+    transform: scale(1.2); /* aumenta um pouco */
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #fff;
+    color: #333;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    background: #eee;
+}
+
+/* SEÇÕES */
+.secao {
+    padding: 70px 20px;
+    text-align: center;
+    color: #5f4436;
+}
+
+.balao{
+
+    color: #fa0000;
+
+}
+
+.prata{
+
+    color: #fa0000;
+
+}
+
+
+
+.secao h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.secao img {
+    width: 300px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    width: 300px;
+    box-shadow: 0 4px 10px #00000020;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* GALERIA */
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.galeria img {
+    width: 250px;
+    border-radius: 12px;
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #5f4436;
+    color: white;
+    margin-top: 40px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .cards, .galeria {
+        flex-direction: column;
+        align-items: center;
+    }
+}
